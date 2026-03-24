@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "name": "Nadia",
+    "skills": [
+      "Python"
+    ],
+    "interests": [
+      "Coding",
+      "reading"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Nadia, Ahmad",
+    "skills": [
+      "Python",
+      "Backend Developer"
+    ],
+    "interests": [
+      "Coding"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Nadia Yousaf",
+    "skills": [
+      "python",
+      "sql",
+      "excel"
+    ],
+    "interests": [
+      "data analysis",
+      "backend"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Nadia Yousaf",
+    "skills": [
+      "python",
+      "sql"
+    ],
+    "interests": [
+      "coding"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "backend developer intern",
+    "company": "Tech Solutions",
+    "required_skills": [
+      "python",
+      "flask",
+      "django"
+    ],
+    "duration": "3"
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer",
+    "company": "Tech Solutions",
+    "required_skills": [
+      "python",
+      "djano"
+    ],
+    "duration": "3"
+  },
+  {
+    "id": 3,
+    "title": "Backend devloper",
+    "company": "Tech",
+    "required_skills": [
+      "python"
+    ],
+    "duration": "3"
+  }
+]
